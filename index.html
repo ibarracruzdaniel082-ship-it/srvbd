@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width">
+
+ <title>Acceso a Base de Datos - Celulares</title>
+
+ <script src="dompurify/purify.min.js"></script>
+ <script type="module" src="libclienteweb/manejaErrores.js"></script>
+
+ <style>
+
+  body{
+   font-family: Arial, Helvetica, sans-serif;
+   margin:20px;
+  }
+
+  footer{
+   margin-top:50px;
+   text-align:center;
+   color:#555;
+   font-size:14px;
+  }
+
+ </style>
+
+</head>
+
+<body>
+
+ <h1>Acceso a Base de Datos - Celulares</h1>
+
+ <p><a href="agrega.html">Agregar Celular</a></p>
+
+ <ul id="lista">
+  <li><progress max="100">Cargando&hellip;</progress></li>
+ </ul>
+
+ <script type="module">
+
+  import { descargaVista } from "./libclienteweb/descargaVista.js"
+
+  descargaVista("api/celular-vista-index.php")
+
+ </script>
+
+ <footer>
+  <p>© 2026 Daniel Ibarra Cruz - Todos los derechos reservados.</p>
+ </footer>
+
+</body>
+
+</html>

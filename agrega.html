@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width">
+
+ <title>Agregar Celular</title>
+
+ <script type="module" src="libclienteweb/manejaErrores.js"></script>
+
+ <style>
+
+  body{
+   font-family: Arial, Helvetica, sans-serif;
+   margin:20px;
+  }
+
+  footer{
+   margin-top:40px;
+   text-align:center;
+   color:#555;
+   font-size:14px;
+  }
+
+ </style>
+
+</head>
+
+<body>
+
+ <form id="formulario">
+
+  <h1>Agregar Celular</h1>
+
+  <p><a href="index.html">Cancelar</a></p>
+
+  <p>
+   <label>
+    Nombre *
+    <input name="nombre" required>
+   </label>
+  </p>
+
+  <p>
+   <label>
+    Marca *
+    <input name="marca" required>
+   </label>
+  </p>
+
+  <p>
+   <label>
+    Precio *
+    <input type="number" step="0.01" name="precio" required>
+   </label>
+  </p>
+
+  <p>* Obligatorio</p>
+
+  <p>
+   <button type="submit">Agregar</button>
+  </p>
+
+ </form>
+
+ <script type="module">
+
+  import {
+   configuraSubmitAccion
+  } from "./libclienteweb/configuraSubmitAccion.js"
+
+  configuraSubmitAccion(
+   "api/celular-agrega.php",
+   formulario,
+   "index.html"
+  )
+
+ </script>
+
+ <footer>
+  <p>© 2026 Daniel Ibarra Cruz - Todos los derechos reservados.</p>
+ </footer>
+
+</body>
+
+</html>
